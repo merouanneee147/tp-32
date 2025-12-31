@@ -1,0 +1,24 @@
+package com.mechach-marouane.fleetmanagement;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+/**
+ * Classe de tests pour l'application Fleet Management.
+ * Vérifie le bon chargement du contexte Spring Boot.
+ *
+ * @author MECHACH MAROUANE
+ * @version 2.0.0
+ * @since 2024-12
+ */
+@SpringBootTest
+class FleetManagementApplicationTests {
+
+    /**
+     * Vérifie que le contexte Spring se charge correctement.
+     */
+    @Test
+    void contextLoads() {
+    }
+}
+
